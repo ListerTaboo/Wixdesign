@@ -1,0 +1,87 @@
+.logo  {
+    display: flex;
+}
+
+.logo p {
+    font-size: 20px;
+}
+
+.big_writing {
+    display: flex;
+    font-family: syne, sans-serif;
+    padding-left: 2%;
+    padding-bottom: 9%
+}
+
+.paragraph1 {
+    font-family: sans-serif;
+    padding-left: 2%;
+    padding-right: 14%
+}
+
+.subscribe {
+    display: flex;
+    font-family: sans-serif;
+}
+
+.checkbox1 {
+    display: flex;
+}
+
+.images {
+    width: 230px;
+    height: 300px;
+    margin-top: 5%;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 5%;
+    display: flex;
+}
+
+footer {
+  background-color: #0b1c26;
+  color: white;
+  padding: 40px 10%;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left,
+.footer-right {
+  margin: 10px 0;
+}
+
+.footer-left h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer-left a {
+  color: #3187a7;
+  text-decoration: none;
+}
+
+.footer-right a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
+
+.footer-right p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff; /* Optional: to match footer */
+}
